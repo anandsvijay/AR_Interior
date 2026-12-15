@@ -165,8 +165,8 @@
         config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 1.25);
       }
 
-      var SLAM_FALLBACK_ENABLED = "false" === "true";
-      var SLAM_SCRIPT_URL = "";
+      var SLAM_FALLBACK_ENABLED = "true" === "true";
+      var SLAM_SCRIPT_URL = "https://cdn.jsdelivr.net/npm/@8thwall/engine-binary@1/dist/xr.js";
       var START_BTN_LABEL = "Start AR";
 
       var canvas = document.getElementById("unity-canvas");
